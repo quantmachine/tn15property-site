@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+    <defs>
+      <linearGradient id="grad0" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" style="stop-color:#0f766e;stop-opacity:1" />
+        <stop offset="100%" style="stop-color:#134e4a;stop-opacity:1" />
+      </linearGradient>
+    </defs>
+    <rect width="800" height="500" fill="url(#grad0)" />
+    <circle cx="400" cy="220" r="80" fill="rgba(255,255,255,0.15)" />
+    <text x="400" y="210" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="bold" text-anchor="middle">RESIDENTIAL PLOT - TN15</text>
+    <text x="400" y="250" fill="#fef08a" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">₹36 Lakhs (₹2,400 / Sq.Ft)</text>
+    <text x="400" y="380" fill="rgba(255,255,255,0.8)" font-family="system-ui, sans-serif" font-size="16" text-anchor="middle">TN15 PROPERTY PORTAL &#8226; KALLAKURICHI &#8226; ULUNDURPET &#8226; CHENNAI &#8226; TAMIL NADU</text>
+  </svg>
