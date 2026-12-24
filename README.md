@@ -1,5 +1,4 @@
-# tn15property.com static site
+# tn15property.com
 
-Generated from the TN15 Property Drupal site. Do not edit the HTML here: edit the
-listing in Drupal, run `scripts/export_static.py` in the `tn15property` repository,
-then commit and push this folder. GitHub Pages serves the `main` branch.
+Simple static website. Edit the text in `index.html`, then commit and push to `main`;
+GitHub Pages publishes it. The old portal addresses redirect to the home page.

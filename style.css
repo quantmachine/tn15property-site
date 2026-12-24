@@ -1,0 +1,35 @@
+*{box-sizing:border-box;margin:0}
+body{font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#17251f;background:#fff}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:18px;padding-bottom:18px}
+.brand{font-weight:700;text-decoration:none;white-space:nowrap}
+.brand b{background:#065f46;color:#fff;padding:5px 9px;border-radius:5px;margin-right:6px}
+.phone{font-weight:600;white-space:nowrap}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,32px);line-height:1.2;letter-spacing:-.01em;margin-bottom:20px}
+.hero{background:#065f46;color:#fff;padding:64px 0}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.hero p{margin-top:20px;font-size:20px;color:#d8efe5;max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{background:#ffd35c;color:#17251f;border:2px solid #ffd35c;padding:11px 22px;border-radius:6px;font-size:18px;font-weight:700;text-decoration:none}
+.btn.line{background:none;color:#fff;border-color:#8fc4af}
+.btn:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid #ffd35c;outline-offset:3px}
+svg{width:100%;height:auto}
+.plot{fill:#0b7657;stroke:#a9d6c4;stroke-width:1.5}
+.park{fill:#3f9a62;stroke:#a9d6c4;stroke-width:1.5}
+.lane{stroke:#ffd35c;stroke-width:2;stroke-dasharray:12 10;fill:none}
+svg text{fill:#d8efe5;font-size:15px;text-anchor:middle}
+main>.wrap{padding-top:64px}
+dl{border-top:1px solid #cfdcd6}
+dl div{display:grid;grid-template-columns:1fr 2fr;gap:24px;padding:18px 0;border-bottom:1px solid #cfdcd6}
+dt{font-weight:700;font-size:20px}
+.places{font-size:21px;max-width:34em}
+.contact{background:#065f46;color:#fff;margin-top:72px;padding:56px 0}
+.contact h2{margin-bottom:8px}
+.contact .actions{margin-top:24px}
+footer.wrap{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:24px;padding-bottom:24px;font-size:16px}
+footer span{margin-right:auto}
+@media(max-width:760px){.split{grid-template-columns:1fr;gap:40px}.hero{padding:44px 0}dl div{grid-template-columns:1fr;gap:2px}main>.wrap{padding-top:48px}footer span{width:100%}}
+@media(max-width:400px){.top{font-size:16px;gap:8px}}
