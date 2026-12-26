@@ -49,3 +49,14 @@ footer span{margin-right:auto}
 .wide .title span{display:block;margin-top:4px;font-size:18px}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr);gap:24px 16px}.video .title{font-size:16px}}
 @media(max-width:760px){.wide{grid-template-columns:1fr}.wide .title{font-size:18px}.wide .title span{font-size:17px}}
+.hero.slim{padding:40px 0 48px}
+.hero .crumb{font-size:16px;color:#d8efe5;margin-bottom:16px}
+.slim h1{font-size:clamp(30px,4.4vw,46px)}
+.hero .actions{margin-top:24px}
+.one{max-width:800px;margin-bottom:0}
+.details{display:inline-block;margin-top:6px;font-weight:600;color:#065f46}
+.others{grid-template-columns:repeat(2,1fr);max-width:800px}
+.plain{text-decoration:none;font-weight:600;line-height:1.4}
+.plain img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;margin-bottom:10px}
+.plain:hover span{text-decoration:underline}
+main>.wrap a:focus-visible{outline-color:#065f46}
