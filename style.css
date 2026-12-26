@@ -43,9 +43,9 @@ footer span{margin-right:auto}
 .video:hover .title{text-decoration:underline}
 .videos a:focus-visible{outline-color:#065f46}
 .more{margin-top:24px;font-weight:600}
-.feature{grid-column:span 2}
-.feature .thumb{aspect-ratio:16/9}
-.feature .title{font-size:20px}
-.feature .title span{display:block;margin-top:4px;font-size:18px}
+.wide{grid-template-columns:repeat(2,1fr);margin-bottom:28px}
+.wide .thumb{aspect-ratio:16/9}
+.wide .title{font-size:20px}
+.wide .title span{display:block;margin-top:4px;font-size:18px}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr);gap:24px 16px}.video .title{font-size:16px}}
-@media(max-width:760px){.feature .title{font-size:18px}.feature .title span{font-size:17px}}
+@media(max-width:760px){.wide{grid-template-columns:1fr}.wide .title{font-size:18px}.wide .title span{font-size:17px}}
