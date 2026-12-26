@@ -43,4 +43,10 @@ footer span{margin-right:auto}
 .video:hover .title{text-decoration:underline}
 .videos a:focus-visible{outline-color:#065f46}
 .more{margin-top:24px;font-weight:600}
+.feature{grid-column:1/-1}
+.feature .video{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:center}
+.feature .thumb{aspect-ratio:16/9}
+.feature .title{margin:0;font-size:24px;line-height:1.35}
+.feature .title span{display:block;margin-top:10px;font-size:20px}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr);gap:24px 16px}.video .title{font-size:16px}}
+@media(max-width:760px){.feature .video{grid-template-columns:1fr;gap:10px}.feature .title{font-size:18px}.feature .title span{margin-top:4px;font-size:17px}}
